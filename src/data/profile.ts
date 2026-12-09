@@ -1,0 +1,57 @@
+export const PROFILE = {
+  fullName: 'Tanna Krishna',
+  fullLegalName: 'Tanna Krishna Kalpeshbhai',
+  monogram: 'TK',
+  professionalTitle: 'Computer Science and Engineering Student | Aspiring Software Developer',
+  shortRole: 'Computer Science & Engineering Student',
+  educationSummary: 'Currently pursuing B.Tech in Computer Science and Engineering at CHARUSAT University.',
+  status:
+    'Open to internship opportunities, collaborative projects, hackathons, and networking with developers and technology enthusiasts.',
+  phone: '+91 9913354698',
+  phoneHref: 'tel:+919913354698',
+  personalEmail: 'tannakrishna411@gmail.com',
+  universityEmail: 'd26cs114@charusat.edu.in',
+  linkedin: 'https://www.linkedin.com/in/krishna-tanna27/',
+  github: 'https://github.com/krishna-tanna',
+  motto: 'Driven by curiosity, defined by creation',
+  mottoSupport: 'Curious by nature. Developer by practice. Always learning.',
+  heroLabel: "HELLO, I'M",
+  heroIntro:
+    'Exploring technology, building digital experiences, and turning ideas into practical solutions.',
+  typingPhrases: [
+    'Software Developer',
+    'Full-Stack Developer',
+    'Backend Developer',
+    'AI Enthusiast',
+    'Problem Solver',
+    'Tech Explorer',
+  ],
+  resumePath: '/resume.pdf',
+  footerTagline: 'Built with curiosity, creativity, and a passion for technology.',
+  languages: ['English', 'Hindi', 'Gujarati'],
+  areasOfInterest: ['Backend Development', 'Frontend Development', 'Cybersecurity', 'AI & Applied NLP'],
+  education: [
+    {
+      degree: 'B.Tech — Computer Science and Engineering',
+      institution: 'CHARUSAT University',
+      period: '2nd Year · D2D Route · Pursuing',
+      detail: 'Building strong foundations across software engineering, backend systems, algorithms, and applied security.',
+    },
+    {
+      degree: 'Diploma in Computer Engineering',
+      institution: 'A. V. Parekh Technical Institute, Rajkot',
+      period: 'Completed · CGPA: 9.27 / 10',
+      detail: 'Graduated with strong academic consistency and hands-on practical training in core computing.',
+    },
+  ],
+  internship: {
+    company: 'Codizious Technology — Rajkot',
+    role: 'Web Development Frameworks Intern',
+    duration: '3-Month Internship',
+    highlights: [
+      'Gained practical exposure to modern web development frameworks through a three-month industry internship.',
+      'Applied web development concepts directly in a practical development environment.',
+      'Developed an understanding of real-world development workflows and collaborative software practices.',
+    ],
+  },
+} as const;
